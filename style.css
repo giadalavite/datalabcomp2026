@@ -1,4 +1,3 @@
-
 :root {
   color-scheme: light;
   --text: #171717;
@@ -289,10 +288,11 @@ p {
   width: min(calc(100% - 3rem), 1600px);
 }
 
-/* Keep introductory text narrow and readable */
+/* Align dashboard introduction with the site header */
 .dashboard-container .dashboard-intro {
-  max-width: 850px;
-  margin-bottom: 2rem;
+  width: min(100%, var(--page-width));
+  max-width: var(--page-width);
+  margin: 0 auto 2rem;
 }
 
 /* Allow dashboard section to use full available width */
@@ -302,6 +302,21 @@ p {
   margin-bottom: 3rem;
 }
 
+/* Align instructions and screenshot with the site header */
+.dashboard-container .dashboard-section > .dashboard-intro {
+  width: min(100%, var(--page-width));
+  max-width: var(--page-width);
+  margin: 0 auto 2rem;
+}
+
+/* Images within dashboard instructions */
+.dashboard-container .dashboard-section img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* Responsive Power BI dashboard */
 .dashboard-container .powerbi-frame {
   display: block;
@@ -309,13 +324,6 @@ p {
   height: clamp(700px, 65vw, 1000px);
   min-height: 700px;
   border: none;
-}
-
-/* Images within dashboard instructions */
-.dashboard-section img {
-  max-width: 100%;
-  height: auto;
-  display: block;
 }
 
 /* Footer */
@@ -384,6 +392,12 @@ p {
   /* Wider dashboard on mobile */
   .dashboard-container {
     width: calc(100% - 2rem);
+  }
+
+  /* Keep introductory content aligned on mobile */
+  .dashboard-container .dashboard-intro,
+  .dashboard-container .dashboard-section > .dashboard-intro {
+    width: 100%;
   }
 
   /* Taller Power BI report on mobile */
