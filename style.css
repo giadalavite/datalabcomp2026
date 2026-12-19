@@ -237,18 +237,6 @@ p { margin: 0 0 1rem; }
     }
 }
 
-/* Wider dashboard layout */
-.dashboard-container {
-    width: min(calc(100% - 3rem), 1500px);
-}
-
-/* Maintain mobile spacing */
-@media (max-width: 650px) {
-    .dashboard-container {
-        width: min(calc(100% - 2rem), 1500px);
-    }
-}
-
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
