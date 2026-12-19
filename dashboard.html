@@ -8,11 +8,14 @@
   <title>Dashboard | Telling Scotland's Health Story</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     <div class="header-inner">
       <a class="site-title" href="index.html">Telling Scotland's Health Story</a>
+
       <nav class="primary-nav" aria-label="Main navigation">
         <ul>
           <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
@@ -21,26 +24,36 @@
       </nav>
     </div>
   </header>
+
   <main id="main-content" class="page-container dashboard-container">
-    <section class="intro">
+
+    <section class="intro dashboard-intro">
       <p class="eyebrow">Explore the data</p>
       <h1>Dashboard</h1>
       <p class="intro-lede">Use the interactive dashboard to explore Scotland's health data.</p>
     </section>
-    <section class="content-section" aria-labelledby="report-heading">
+
+    <section class="dashboard-section" aria-labelledby="report-heading">
       <h2 id="report-heading">Explore the dashboard</h2>
       <p>Please allow a few moments for the interactive dashboard to load.</p>
-      <iframe 
+
+      <iframe
         class="powerbi-frame"
-        width="2048"
-        height="1224"
-        title="Master_Dashboard" 
+        title="Telling Scotland's Health Story interactive dashboard"
         src="https://app.fabric.microsoft.com/view?r=eyJrIjoiNmRlMzcxYWMtNzBjOC00MzZjLTg0YTYtNDAyMzJhOTY2MzkyIiwidCI6IjdlYzRhMzAzLThiNjQtNDczMy1hMjUxLWM2OWRjYzlkNmFmOSIsImMiOjh9" 
         frameborder="0" 
-        allowFullScreen="true"></iframe>
-      </div>
-    </section>
+        allowFullScreen="true">
+        </iframe>
+</section>
+
   </main>
-  <footer class="site-footer"><div class="footer-inner"><p>Telling Scotland's Health Story</p><a href="#main-content">Back to top</a></div></footer>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Telling Scotland's Health Story</p>
+      <a href="#main-content">Back to top</a>
+    </div>
+  </footer>
+
 </body>
 </html>
