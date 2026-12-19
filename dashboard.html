@@ -3,61 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <link rel="icon" type="image/png" href="datalab_logo.png">
+
   <meta name="description" content="Explore the Telling Scotland's Health Story data dashboard.">
+
   <title>Dashboard | Telling Scotland's Health Story</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <!-- Header and navigation -->
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-title" href="index.html">Telling Scotland's Health Story</a>
+
+      <a class="site-title" href="index.html">
+        Telling Scotland's Health Story
+      </a>
 
       <nav class="primary-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
-          <li><a href="insights.html">Insights</a></li>
+          <li>
+            <a href="dashboard.html" aria-current="page">Dashboard</a>
+          </li>
+          <li>
+            <a href="insights.html">Insights</a>
+          </li>
         </ul>
       </nav>
+
     </div>
   </header>
 
+  <!-- Main content -->
   <main id="main-content" class="page-container dashboard-container">
 
+    <!-- Page introduction -->
     <section class="intro dashboard-intro">
       <p class="eyebrow">Explore the data</p>
+
       <h1>Dashboard</h1>
-      <p class="intro-lede">Use the interactive dashboard to explore Scotland's health data.</p>
+
+      <p class="intro-lede">
+        Use the interactive dashboard to explore Scotland's health data.
+      </p>
     </section>
 
+    <!-- Dashboard instructions -->
     <section class="dashboard-section" aria-labelledby="report-heading">
-      <h2 id="report-heading">Explore the dashboard</h2>
-      <p>Please allow a few moments for the interactive dashboard to load.</p>
 
-      <p>To get the best viewing experience, please select full-screen mode using the icon in the bottom-right corner of the dashboard.</p>
-      
-      <img src="full-screen-mode-screenshot.png" 
-        alt="Screenshot highlighting the full-screen mode icon in the bottom-right corner of the dashboard.">
+      <div class="dashboard-intro">
+
+        <h2 id="report-heading">Explore the dashboard</h2>
+
+        <p>
+          Please allow a few moments for the interactive dashboard to load.
+        </p>
+
+        <p>
+          To get the best viewing experience, please select full-screen mode
+          using the icon in the bottom-right corner of the dashboard.
+        </p>
+
+        <img
+          src="full-screen-mode-screenshot.png"
+          alt="Screenshot highlighting the full-screen mode icon in the bottom-right corner of the dashboard."
+        >
+
+      </div>
 
     </section>
 
-   <section class="dashboard-report" aria-label="Interactive health dashboard">
+    <!-- Interactive Power BI dashboard -->
+    <section class="dashboard-report" aria-label="Interactive health dashboard">
 
-    <iframe
+      <iframe
         class="powerbi-frame"
         title="Telling Scotland's Health Story interactive dashboard"
         src="https://app.fabric.microsoft.com/view?r=eyJrIjoiNmRlMzcxYWMtNzBjOC00MzZjLTg0YTYtNDAyMzJhOTY2MzkyIiwidCI6IjdlYzRhMzAzLThiNjQtNDczMy1hMjUxLWM2OWRjYzlkNmFmOSIsImMiOjh9" 
-        frameborder="0" 
-        allowFullScreen="true">
-        </iframe>
-    
-   </section>
+         allowfullscreen="true">
+      </iframe>
+
+    </section>
 
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-inner">
       <p>Telling Scotland's Health Story</p>
