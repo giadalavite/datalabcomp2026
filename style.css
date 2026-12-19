@@ -219,6 +219,24 @@ p { margin: 0 0 1rem; }
   .powerbi-frame { min-height: 550px; }
 }
 
+/* Power BI dashboard */
+.powerbi-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    min-height: 600px;
+    border: none;
+    display: block;
+}
+
+/* Responsive dashboard on mobile */
+@media (max-width: 600px) {
+    .powerbi-frame {
+        aspect-ratio: 4 / 5;
+        min-height: 650px;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
