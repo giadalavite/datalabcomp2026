@@ -1,3 +1,4 @@
+
 :root {
   color-scheme: light;
   --text: #171717;
@@ -10,9 +11,13 @@
   font-family: Arial, Helvetica, sans-serif;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -23,9 +28,19 @@ body {
   line-height: 1.7;
 }
 
-a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
-a:hover { color: var(--link-hover); text-decoration-thickness: 2px; }
-a:focus-visible, button:focus-visible {
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible,
+button:focus-visible {
   outline: 3px solid #1d5f91;
   outline-offset: 4px;
   border-radius: 2px;
@@ -41,16 +56,25 @@ a:focus-visible, button:focus-visible {
   border: 2px solid var(--link);
   color: var(--link);
 }
-.skip-link:focus { top: 1rem; }
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Header and navigation */
 
 .site-header {
   border-bottom: 1px solid var(--border);
   background: #ffffff;
 }
-.header-inner, .page-container, .footer-inner {
+
+.header-inner,
+.page-container,
+.footer-inner {
   width: min(calc(100% - 3rem), var(--page-width));
   margin-inline: auto;
 }
+
 .header-inner {
   min-height: 88px;
   display: flex;
@@ -58,6 +82,7 @@ a:focus-visible, button:focus-visible {
   justify-content: space-between;
   gap: 2rem;
 }
+
 .site-title {
   color: var(--text);
   font-size: 1.25rem;
@@ -65,7 +90,11 @@ a:focus-visible, button:focus-visible {
   line-height: 1.25;
   text-decoration: none;
 }
-.site-title:hover { color: var(--link); }
+
+.site-title:hover {
+  color: var(--link);
+}
+
 .primary-nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -74,6 +103,7 @@ a:focus-visible, button:focus-visible {
   margin: 0;
   padding: 0;
 }
+
 .primary-nav a {
   display: inline-block;
   padding: 0.5rem 0;
@@ -83,18 +113,26 @@ a:focus-visible, button:focus-visible {
   text-decoration: none;
   border-bottom: 2px solid transparent;
 }
-.primary-nav a:hover, .primary-nav a[aria-current="page"] {
+
+.primary-nav a:hover,
+.primary-nav a[aria-current="page"] {
   color: var(--link);
   border-bottom-color: var(--link);
 }
 
-.page-container { padding-block: 3.5rem 5rem; }
+/* General page layout */
+
+.page-container {
+  padding-block: 3.5rem 5rem;
+}
+
 .intro {
   max-width: 850px;
   padding-bottom: 2.5rem;
   border-bottom: 1px solid var(--border);
   margin-bottom: 2.5rem;
 }
+
 .eyebrow {
   margin: 0 0 0.75rem;
   color: var(--muted);
@@ -103,15 +141,35 @@ a:focus-visible, button:focus-visible {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-h1, h2, h3 {
+
+h1,
+h2,
+h3 {
   color: var(--text);
   line-height: 1.2;
   letter-spacing: -0.025em;
 }
-h1 { max-width: 900px; margin: 0; font-size: clamp(2.1rem, 5vw, 3.5rem); }
-h2 { margin: 0 0 1rem; font-size: clamp(1.55rem, 3vw, 2rem); }
-h3 { margin: 0 0 0.75rem; font-size: 1.25rem; }
-p { margin: 0 0 1rem; }
+
+h1 {
+  max-width: 900px;
+  margin: 0;
+  font-size: clamp(2.1rem, 5vw, 3.5rem);
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+}
+
+h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
 .intro-lede {
   max-width: 720px;
   margin: 1.25rem 0 0;
@@ -119,21 +177,41 @@ p { margin: 0 0 1rem; }
   font-size: 1.25rem;
   line-height: 1.55;
 }
-.content-section { max-width: 850px; margin: 0 0 3rem; }
+
+.content-section {
+  max-width: 850px;
+  margin: 0 0 3rem;
+}
+
+/* Homepage content */
+
 .people-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2rem;
 }
-.person { min-width: 0; }
-.page-list { padding-left: 1.5rem; margin: 0; }
-.page-list li { padding-left: 0.35rem; margin: 0 0 0.65rem; }
+
+.person {
+  min-width: 0;
+}
+
+.page-list {
+  padding-left: 1.5rem;
+  margin: 0;
+}
+
+.page-list li {
+  padding-left: 0.35rem;
+  margin: 0 0 0.65rem;
+}
+
 .explore-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
   margin-top: 1.5rem;
 }
+
 .explore-card {
   min-height: 210px;
   display: flex;
@@ -148,11 +226,13 @@ p { margin: 0 0 1rem; }
   background: #ffffff;
   transition: border-color 150ms ease, background-color 150ms ease;
 }
+
 .explore-card:hover {
   color: var(--text);
   border-color: var(--link);
   background: var(--surface);
 }
+
 .feature-icon {
   width: 42px;
   height: 42px;
@@ -163,10 +243,28 @@ p { margin: 0 0 1rem; }
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.explore-title { font-size: 1.25rem; font-weight: 700; }
-.explore-description { color: var(--muted); font-size: 1rem; }
-.accessibility-section { padding-top: 0.5rem; }
-.placeholder-note { color: var(--muted); font-style: italic; }
+
+.explore-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.explore-description {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.accessibility-section {
+  padding-top: 0.5rem;
+}
+
+.placeholder-note {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Embed placeholder */
+
 .embed-placeholder {
   margin-top: 1.5rem;
   padding: 2rem;
@@ -174,21 +272,59 @@ p { margin: 0 0 1rem; }
   border-radius: 8px;
   background: var(--surface);
 }
-.embed-placeholder p:last-child { margin-bottom: 0; }
+
+.embed-placeholder p:last-child {
+  margin-bottom: 0;
+}
+
 .embed-placeholder code {
   overflow-wrap: anywhere;
   font-size: 0.9em;
 }
-.powerbi-frame {
+
+/* Dashboard page styling */
+
+/* Wider dashboard layout */
+.dashboard-container {
+  width: min(calc(100% - 3rem), 1600px);
+}
+
+/* Keep introductory text narrow and readable */
+.dashboard-container .dashboard-intro {
+  max-width: 850px;
+  margin-bottom: 2rem;
+}
+
+/* Allow dashboard section to use full available width */
+.dashboard-container .dashboard-section {
+  width: 100%;
+  max-width: none;
+  margin-bottom: 3rem;
+}
+
+/* Responsive Power BI dashboard */
+.dashboard-container .powerbi-frame {
   display: block;
   width: 100%;
+  height: clamp(700px, 65vw, 1000px);
   min-height: 700px;
-  border: 0;
+  border: none;
 }
+
+/* Images within dashboard instructions */
+.dashboard-section img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Footer */
+
 .site-footer {
   border-top: 1px solid var(--border);
   background: var(--surface);
 }
+
 .footer-inner {
   min-height: 76px;
   display: flex;
@@ -198,9 +334,15 @@ p { margin: 0 0 1rem; }
   color: var(--muted);
   font-size: 0.95rem;
 }
-.footer-inner p { margin: 0; }
+
+.footer-inner p {
+  margin: 0;
+}
+
+/* Mobile layout */
 
 @media (max-width: 650px) {
+
   .header-inner {
     align-items: flex-start;
     flex-direction: column;
@@ -208,61 +350,59 @@ p { margin: 0 0 1rem; }
     gap: 0.75rem;
     padding-block: 1rem;
   }
-  .primary-nav ul { gap: 1.25rem; }
-  .header-inner, .page-container, .footer-inner {
+
+  .primary-nav ul {
+    gap: 1.25rem;
+  }
+
+  .header-inner,
+  .page-container,
+  .footer-inner {
     width: min(calc(100% - 2rem), var(--page-width));
   }
-  .page-container { padding-block: 2.5rem 3.5rem; }
-  .people-grid, .explore-grid { grid-template-columns: 1fr; }
-  .explore-card { min-height: 170px; }
-  .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding-block: 1rem; }
-  .powerbi-frame { min-height: 550px; }
+
+  .page-container {
+    padding-block: 2.5rem 3.5rem;
+  }
+
+  .people-grid,
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .explore-card {
+    min-height: 170px;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 1rem;
+  }
+
+  /* Wider dashboard on mobile */
+  .dashboard-container {
+    width: calc(100% - 2rem);
+  }
+
+  /* Taller Power BI report on mobile */
+  .dashboard-container .powerbi-frame {
+    height: 750px;
+    min-height: 750px;
+  }
 }
 
-.dashboard-intro {
-    max-width: 850px;
-    margin-bottom: 2rem;
-}
-
-.dashboard-section img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
-
-/* Wider dashboard layout */
-.dashboard-container {
-    width: min(calc(100% - 3rem), 1600px);
-}
-
-/* Allow dashboard section to use full available width */
-.dashboard-container .dashboard-section {
-    width: 100%;
-    max-width: none;
-}
-
-/* Power BI dashboard */
-.powerbi-frame {
-    display: block;
-    width: 100%;
-    height: clamp(700px, 65vw, 1000px);
-    min-height: 700px;
-    border: none;
-}
-
-/* Responsive dashboard on mobile */
-@media (max-width: 650px) {
-    .dashboard-container {
-        width: calc(100% - 2rem);
-    }
-
-    .powerbi-frame {
-        height: 750px;
-        min-height: 750px;
-    }
-}
+/* Reduced motion accessibility */
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { transition-duration: 0.01ms !important; }
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
 }
