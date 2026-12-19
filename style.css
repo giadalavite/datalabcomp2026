@@ -224,15 +224,21 @@ p { margin: 0 0 1rem; }
     margin-bottom: 2rem;
 }
 
+.dashboard-section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
 /* Wider dashboard layout */
 .dashboard-container {
     width: min(calc(100% - 3rem), 1600px);
 }
 
-/* Remove the content width restriction on the dashboard */
-.dashboard-container .content-section {
-    max-width: none;
+/* Allow dashboard section to use full available width */
+.dashboard-container .dashboard-section {
     width: 100%;
+    max-width: none;
 }
 
 /* Power BI dashboard */
