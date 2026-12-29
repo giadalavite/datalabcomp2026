@@ -7,56 +7,32 @@
   <title>Dashboard | Telling Scotland's Health Story</title>
   <link rel="icon" type="image/png" href="datalab_logo.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="style_v2.css">
-  <style>
-    .fullscreen-btn {
-      display: block;
-      margin: 0 auto 1.25rem;
-      padding: 1rem 2.5rem;
-      font: inherit;
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: #ffffff;
-      background: #C2410C;
-      border: 0;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-    .fullscreen-btn:hover { background: #7C3112; }
-    .fullscreen-btn[hidden] { display: none; }
-    .dashboard-container .powerbi-frame { height: 85vh; min-height: 450px; }
-  </style>
+  <link rel="stylesheet" href="style_v3.css">
 </head>
-
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
     <div class="header-inner">
-     <a class="site-title" href="index.html">
-  <i class="fa-solid fa-house" aria-hidden="true"></i>
-  Telling Scotland's Health Story
-</a>
-
-<nav class="primary-nav" aria-label="Main navigation">
-  <ul>
-    <li><a href="dashboard.html"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Dashboard</a></li>
-    <li><a href="insights.html"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Insights</a></li>
-  </ul>
-</nav>
+      <a class="site-title" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Telling Scotland's Health Story</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="dashboard.html" aria-current="page"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Dashboard</a></li>
+          <li><a href="insights.html"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Insights</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main id="main-content" class="page-container dashboard-container">
-    <section class="intro dashboard-intro">
+  <main id="main-content" class="page-container">
+    <section class="intro">
       <p class="eyebrow">Explore the data</p>
       <h1>Dashboard</h1>
       <p class="intro-lede">Start with the national picture, then dig into your health board.</p>
     </section>
 
-    <section class="dashboard-section" aria-label="Interactive health dashboard">
-      <button type="button" class="fullscreen-btn">⛶ View full screen</button>
-
+    <section class="report" aria-label="Interactive health dashboard">
+      <button type="button" class="fullscreen-btn"><i class="fa-solid fa-expand" aria-hidden="true"></i> View full screen</button>
       <iframe
         class="powerbi-frame"
         title="Telling Scotland's Health Story interactive dashboard"
@@ -72,16 +48,6 @@
       <a href="#main-content">Back to top</a>
     </div>
   </footer>
-
-  <script>
-    const button = document.querySelector('.fullscreen-btn');
-    const frame = document.querySelector('.powerbi-frame');
-
-    // Hide the button where the browser can't do full screen
-    button.hidden = !frame.requestFullscreen;
-    button.addEventListener('click', function () {
-      frame.requestFullscreen();
-    });
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>
