@@ -80,7 +80,10 @@
 
     <!-- Interactive Power BI dashboard -->
     <section class="dashboard-report" aria-label="Interactive health dashboard">
-
+<button type="button" class="fullscreen-btn"
+  onclick="document.querySelector('.powerbi-frame').requestFullscreen()">
+  View full screen
+</button>
       <iframe
         class="powerbi-frame"
         title="Telling Scotland's Health Story interactive dashboard"
