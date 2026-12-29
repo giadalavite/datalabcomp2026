@@ -420,3 +420,15 @@ p {
     transition-duration: 0.01ms !important;
   }
 }
+/*Linkedin Icon-link*/
+.linkedin-link {
+  display: inline-block;
+  margin-left: 0.4rem;
+  color: #0a66c2;
+  vertical-align: middle;
+  text-decoration: none;
+}
+
+.linkedin-link:hover {
+  color: #004182;
+}
