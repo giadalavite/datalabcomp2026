@@ -465,3 +465,8 @@ button:focus-visible { outline-color: var(--p5); }
 
 .linkedin-link { color: var(--p4); }
 .linkedin-link:hover { color: var(--p5); }
+
+.dashboard-container .powerbi-frame {
+  height: 85vh;
+  min-height: 450px;
+}
