@@ -7,35 +7,27 @@
   <title>Telling Scotland's Health Story</title>
   <link rel="icon" type="image/png" href="datalab_logo.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="style_v2.css">
-  <style>
-    .palette { display: flex; flex-wrap: wrap; gap: 1rem; padding: 0; list-style: none; }
-    .palette li { text-align: center; }
-    .palette span { display: block; width: 4.5rem; height: 4.5rem; margin-bottom: 0.3rem; background: var(--swatch); border: 1px solid #767676; }
-  </style>
+  <link rel="stylesheet" href="style_v3.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-title" href="index.html">
-  <i class="fa-solid fa-house" aria-hidden="true"></i>
-  Telling Scotland's Health Story
-</a>
-<nav class="primary-nav" aria-label="Main navigation">
-  <ul>
-    <li><a href="dashboard.html"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Dashboard</a></li>
-    <li><a href="insights.html"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Insights</a></li>
-  </ul>
-</nav>
+      <a class="site-title" href="index.html" aria-current="page"><i class="fa-solid fa-house" aria-hidden="true"></i> Telling Scotland's Health Story</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="dashboard.html"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Dashboard</a></li>
+          <li><a href="insights.html"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Insights</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
   <main id="main-content" class="page-container">
-    <section class="intro" aria-labelledby="page-heading">
+    <section class="intro">
       <p class="eyebrow">Data Lab Data Visualisation Competition · 2026</p>
-      <h1 id="page-heading">Telling Scotland's Health Story</h1>
+      <h1>Telling Scotland's Health Story</h1>
       <p class="intro-lede">What’s driving health and healthcare performance in Scotland? Explore the trends nationally and by health board.</p>
     </section>
 
@@ -165,11 +157,6 @@
       <a href="#main-content">Back to top</a>
     </div>
   </footer>
-  <script>
-    // Show each square's hex code underneath it
-    document.querySelectorAll('.palette li').forEach(function (li) {
-      li.querySelector('code').textContent = li.style.getPropertyValue('--swatch').trim();
-    });
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>
