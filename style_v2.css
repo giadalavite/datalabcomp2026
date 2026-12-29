@@ -470,3 +470,14 @@ button:focus-visible { outline-color: var(--p5); }
   height: 85vh;
   min-height: 450px;
 }
+
+.fullscreen-btn {
+  margin-bottom: 0.75rem;
+  padding: 0.6rem 1.2rem;
+  font: inherit;
+  color: #fff;
+  background: #7C3112;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
