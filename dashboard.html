@@ -3,99 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <link rel="icon" type="image/png" href="datalab_logo.png">
-
   <meta name="description" content="Explore the Telling Scotland's Health Story data dashboard.">
-
   <title>Dashboard | Telling Scotland's Health Story</title>
-
+  <link rel="icon" type="image/png" href="datalab_logo.png">
   <link rel="stylesheet" href="style_v2.css">
+  <style>
+    .fullscreen-btn {
+      display: block;
+      margin: 0 auto 1.25rem;
+      padding: 1rem 2.5rem;
+      font: inherit;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: #C2410C;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .fullscreen-btn:hover { background: #7C3112; }
+    .fullscreen-btn[hidden] { display: none; }
+    .dashboard-container .powerbi-frame { height: 85vh; min-height: 450px; }
+  </style>
 </head>
 
 <body>
-
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Header and navigation -->
   <header class="site-header">
     <div class="header-inner">
-
-      <a class="site-title" href="index.html">
-        Telling Scotland's Health Story
-      </a>
-
+      <a class="site-title" href="index.html">Telling Scotland's Health Story</a>
       <nav class="primary-nav" aria-label="Main navigation">
         <ul>
-          <li>
-            <a href="dashboard.html" aria-current="page">Dashboard</a>
-          </li>
-          <li>
-            <a href="insights.html">Insights</a>
-          </li>
+          <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+          <li><a href="insights.html">Insights</a></li>
         </ul>
       </nav>
-
     </div>
   </header>
 
-  <!-- Main content -->
   <main id="main-content" class="page-container dashboard-container">
-
-    <!-- Page introduction -->
     <section class="intro dashboard-intro">
       <p class="eyebrow">Explore the data</p>
-
       <h1>Dashboard</h1>
-
-      <p class="intro-lede">
-        Use the interactive dashboard to explore Scotland's health data.
-      </p>
+      <p class="intro-lede">Start with the national picture, then dig into your health board.</p>
     </section>
 
-    <!-- Dashboard instructions -->
-    <section class="dashboard-section" aria-labelledby="report-heading">
+    <section class="dashboard-section" aria-label="Interactive health dashboard">
+      <button type="button" class="fullscreen-btn">⛶ View full screen</button>
 
-      <div class="dashboard-intro">
-
-        <h2 id="report-heading">Explore the dashboard</h2>
-
-        <p>
-          Please allow a few moments for the interactive dashboard to load.
-        </p>
-
-        <p>
-          To get the best viewing experience, please select full-screen mode
-          using the icon in the bottom-right corner of the dashboard.
-        </p>
-
-        <img
-          src="full-screen-mode-screenshot.png"
-          alt="Screenshot highlighting the full-screen mode icon in the bottom-right corner of the dashboard."
-        >
-
-      </div>
-
-    </section>
-
-    <!-- Interactive Power BI dashboard -->
-    <section class="dashboard-report" aria-label="Interactive health dashboard">
-<button type="button" class="fullscreen-btn"
-  onclick="document.querySelector('.powerbi-frame').requestFullscreen()">
-  View full screen
-</button>
       <iframe
         class="powerbi-frame"
         title="Telling Scotland's Health Story interactive dashboard"
-        src="https://app.fabric.microsoft.com/view?r=eyJrIjoiNmRlMzcxYWMtNzBjOC00MzZjLTg0YTYtNDAyMzJhOTY2MzkyIiwidCI6IjdlYzRhMzAzLThiNjQtNDczMy1hMjUxLWM2OWRjYzlkNmFmOSIsImMiOjh9" 
-         allowfullscreen="true">
+        src="https://app.fabric.microsoft.com/view?r=eyJrIjoiNmRlMzcxYWMtNzBjOC00MzZjLTg0YTYtNDAyMzJhOTY2MzkyIiwidCI6IjdlYzRhMzAzLThiNjQtNDczMy1hMjUxLWM2OWRjYzlkNmFmOSIsImMiOjh9"
+        allowfullscreen>
       </iframe>
-
     </section>
-
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-inner">
       <p>Telling Scotland's Health Story</p>
@@ -103,5 +68,15 @@
     </div>
   </footer>
 
+  <script>
+    const button = document.querySelector('.fullscreen-btn');
+    const frame = document.querySelector('.powerbi-frame');
+
+    // Hide the button where the browser can't do full screen
+    button.hidden = !frame.requestFullscreen;
+    button.addEventListener('click', function () {
+      frame.requestFullscreen();
+    });
+  </script>
 </body>
 </html>
