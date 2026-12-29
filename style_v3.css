@@ -88,3 +88,12 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--p5); outline-of
   border-radius: 50%;
   border: 4px solid var(--p2);
 }
+/* 9. Centering Name and Photo */
+.headshot {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.person h3 {
+  text-align: center;
+}
