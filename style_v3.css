@@ -51,7 +51,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--p5); outline-of
 
 /* 5. Home page */
 .people-grid, .explore-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
-.linkedin-link { margin-left: 0.4rem; }
+.linkedin-link { display: inline-block; margin-left: 0.4rem; text-decoration: none; }
 .page-list { margin: 0 0 1rem; padding-left: 1.5rem; }
 .page-list li { margin-bottom: 0.65rem; }
 .explore-card { display: flex; flex-direction: column; padding: 2rem; border: 1px solid var(--p2); border-radius: 8px; color: var(--text); text-decoration: none; }
